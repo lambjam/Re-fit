@@ -75,9 +75,15 @@ body.nav-open .site-drawer { transform:translateX(0); visibility:visible; }
 .about-card h2 { margin:0 0 12px; color:#405b43; font:500 1.38rem/1.25 "Lora",Georgia,serif; }
 .subpage-note { width:min(690px,100%); margin:30px auto 0; color:#59694f; font-size:.98rem; line-height:1.7; }
 .subpage-contact { display:inline-block; margin-top:30px; color:#405b43; font:500 1rem/1.5 "Lora",Georgia,serif; text-underline-offset:5px; }
+.about-layout { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:start; text-align:left; }
+.about-sidebar { display:grid; gap:24px; min-width:0; }
+.about-sidebar .purpose-card { margin:0; }
+.about-sidebar .find-us-grid { grid-template-columns:minmax(0,1fr); }
+.about-sidebar .find-us-item small { overflow-wrap:anywhere; }
+.former-founder { margin:24px 0 0; padding-top:18px; border-top:1px solid rgba(64,91,67,.14); color:#71876a; font-size:.85rem; line-height:1.6; }
 .team-section { margin:0 0 42px; text-align:left; }
 .team-section > h2, .purpose-card h2, .find-us h2 { margin:0 0 20px; color:#405b43; font:500 clamp(1.6rem,3vw,2.2rem)/1.2 "Lora",Georgia,serif; }
-.team-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.team-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:24px; }
 .team-member { padding:22px; border:1px solid rgba(64,91,67,.14); border-radius:24px; background:rgba(255,253,247,.78); box-shadow:0 9px 22px rgba(64,84,62,.07); }
 .team-photo { display:grid; width:100%; aspect-ratio:1 / .78; place-items:center; margin-bottom:20px; border:2px dashed rgba(64,91,67,.34); border-radius:18px; color:#71876a; background:linear-gradient(135deg,rgba(182,196,156,.53),rgba(255,253,247,.82)); font:500 1rem/1 "Lora",Georgia,serif; }
 .team-photo-image { display:block; aspect-ratio:4 / 5; border:0; object-fit:cover; object-position:center; }
@@ -378,7 +384,7 @@ body.nav-open .site-drawer { transform:translateX(0); visibility:visible; }
   .subpage-content { margin-top:54px; }
   .stat-grid, .about-grid { grid-template-columns:1fr; gap:13px; }
   .stat-card, .about-card { min-height:0; padding:22px; }
-  .team-grid, .find-us-grid { grid-template-columns:1fr; }
+  .about-layout, .team-grid, .find-us-grid { grid-template-columns:1fr; }
   .team-member { padding:18px; }
   .purpose-card, .find-us { padding:22px; }
   .research-finding { grid-template-columns:1fr; gap:12px; padding:22px; }
